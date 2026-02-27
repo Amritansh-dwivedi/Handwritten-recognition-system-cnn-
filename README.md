@@ -44,6 +44,9 @@ This will start a local web server (usually at `http://localhost:8501`) where yo
 ## 🚀 Project Preview
 
 <p align="center">
+  <img width="1740" height="897" alt="Screenshot 2026-02-27 225232" src="https://github.com/user-attachments/assets/9867c597-5b43-4dfb-b052-89b74192e0c1" />
+
   
 </p>
+
 
