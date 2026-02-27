@@ -39,3 +39,11 @@ Once the model is saved, you can run the Streamlit application to interact with 
 streamlit run app.py
 ```
 This will start a local web server (usually at `http://localhost:8501`) where you can upload an image of a handwritten digit to see the CNN's prediction.
+
+
+## 🚀 Project Preview
+
+<p align="center">
+  
+</p>
+
